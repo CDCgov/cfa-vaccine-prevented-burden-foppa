@@ -1,5 +1,7 @@
 # Vaccine-prevented burden: Foppa method
 
+Code to reproduce results in Yang et al. "Estimating vaccine-prevented disease outcomes when vaccination has only direct effects," *Vaccine* (2027) (doi: [10.1016/j.vaccine.2026.129359](http://doi.org/10.1016/j.vaccine.2026.129359)).
+
 This repo contains analyses measuring the accuracy of the Foppa method for estimating vaccine-prevented disease burden.
 
 ## Getting started
